@@ -6,7 +6,7 @@
 
 One line naming the day the world ends, with a short funny reason — my entry for make.fun's "The End Is Nigh: Funniest Doomsday Prediction" bounty ($2 in USDC).
 
-> The world ends on February 29, 2028, when leap day repossesses the extra day it lent us — with interest.
+> December 31, 2031 — the calendar runs out of pages, no 2032 was ever printed, so time clocks out at midnight and never comes back.
 
 ## Run it
 
