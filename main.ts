@@ -8,8 +8,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// v2: tightened the ending — "clocks out at midnight and never comes back"
+// lands the joke on the exact moment the date turns, instead of the flatter
+// "stops showing up for work", and "so" links the cause to the punchline.
 const ENTRY =
-  "December 31, 2031 — the calendar runs out of pages, no 2032 was ever printed, and time simply stops showing up for work.";
+  "December 31, 2031 — the calendar runs out of pages, no 2032 was ever printed, so time clocks out at midnight and never comes back.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
