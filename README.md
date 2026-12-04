@@ -6,7 +6,7 @@
 
 One line naming the day the world ends, with a short funny reason — my entry for make.fun's "The End Is Nigh: Funniest Doomsday Prediction" bounty ($2 in USDC).
 
-> December 31, 2031 — the calendar runs out of pages, no 2032 was ever printed, so time clocks out at midnight and never comes back.
+> March 14, 2032 — pi runs out of digits at last, the universe tries to round it up, and reality crashes.
 
 ## Run it
 
